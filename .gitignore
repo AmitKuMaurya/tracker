@@ -11,3 +11,5 @@ obj/
 # logs and temporary
 *.log
 EOF
+config.bat
+node_modules
