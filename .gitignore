@@ -4,7 +4,6 @@ cat > .gitignore << 'EOF'
 *.out
 *.exe
 *# ignore environment & secrets
-.env
 *.env
 # common build folders
 obj/
@@ -13,3 +12,5 @@ obj/
 # logs and temporary
 *.log
 EOF
+config.bat
+node_modules
